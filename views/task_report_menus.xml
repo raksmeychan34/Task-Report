@@ -1,0 +1,18 @@
+<odoo>
+  <menuitem id="menu_monthly_task_report"
+            name="Monthly Task Report"
+            parent="account.menu_finance_reports"
+            sequence="90"/>
+
+  <menuitem id="menu_efiling_sales"
+            name="E-Filing Sales"
+            parent="menu_monthly_task_report"
+            action="action_efiling_sales_wizard"
+            sequence="10"/>
+
+  <menuitem id="menu_efiling_purchases"
+            name="E-Filing Purchases"
+            parent="menu_monthly_task_report"
+            action="action_efiling_purchases_wizard"
+            sequence="20"/>
+</odoo>

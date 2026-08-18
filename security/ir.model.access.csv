@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_efiling_sales_wizard_account_readonly,efiling.sales.wizard.account_readonly,model_efiling_sales_wizard,account.group_account_readonly,1,1,1,1
+access_efiling_sales_wizard_account_invoice,efiling.sales.wizard.account_invoice,model_efiling_sales_wizard,account.group_account_invoice,1,1,1,1
+access_efiling_purchases_wizard_account_readonly,efiling.purchases.wizard.account_readonly,model_efiling_purchases_wizard,account.group_account_readonly,1,1,1,1
+access_efiling_purchases_wizard_account_invoice,efiling.purchases.wizard.account_invoice,model_efiling_purchases_wizard,account.group_account_invoice,1,1,1,1
