@@ -1,0 +1,31 @@
+<odoo>
+  <record id="view_withholding_tax_wizard_form" model="ir.ui.view">
+    <field name="name">withholding.tax.wizard.form</field>
+    <field name="model">withholding.tax.wizard</field>
+    <field name="arch" type="xml">
+      <form string="Withholding Tax Report">
+        <group invisible="state != 'choose'">
+          <field name="date_from"/>
+          <field name="date_to"/>
+        </group>
+        <group invisible="state != 'get'">
+          <field name="file_data" filename="file_name" readonly="1"/>
+          <field name="file_name" invisible="1"/>
+        </group>
+        <footer>
+          <button name="action_generate" type="object" string="Download" class="btn-primary" invisible="state != 'choose'"/>
+          <button name="action_back" type="object" string="Go Back" invisible="state != 'get'"/>
+          <button string="Cancel" class="btn-secondary" special="cancel" invisible="state != 'choose'"/>
+          <button string="Close" class="btn-secondary" special="cancel" invisible="state != 'get'"/>
+        </footer>
+      </form>
+    </field>
+  </record>
+
+  <record id="action_withholding_tax_wizard" model="ir.actions.act_window">
+    <field name="name">Withholding Tax</field>
+    <field name="res_model">withholding.tax.wizard</field>
+    <field name="view_mode">form</field>
+    <field name="target">new</field>
+  </record>
+</odoo>

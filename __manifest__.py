@@ -11,8 +11,9 @@
     'depends': ['base', 'account', 'purchase'],
     'data': [
         'security/ir.model.access.csv',
-        'wizard/efiling_sales_wizard_views.xml',
-        'wizard/efiling_purchases_wizard_views.xml',
+        'views/efiling_sales_wizard_views.xml',
+        'views/efiling_purchases_wizard_views.xml',
+        'views/withholding_tax_wizard_views.xml',
         'views/task_report_menus.xml',
         
     ],
